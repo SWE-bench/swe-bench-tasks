@@ -31,11 +31,11 @@ RUN conda config --append channels conda-forge
 
 RUN adduser --disabled-password --gecos 'dog' nonroot
 
-RUN <<EOF_439d07f66806
+RUN <<EOF_f702a70fe177
 #!/bin/bash
 set -euxo pipefail
 source /opt/miniconda3/bin/activate
-cat <<'EOF_9e95f5e7331a' > /root/environment.yml
+cat <<'EOF_67b2b24a0689' > /root/environment.yml
 name: testbed
 channels:
   - defaults
@@ -121,7 +121,7 @@ dependencies:
       - tabulate==0.8.10
       - tbump==6.9.0
       - tomli==2.0.2
-      - tomlkit==0.13.2
+      - tomlkit==0.11.7
       - towncrier==22.12.0
       - tox==4.23.2
       - types-pkg-resources==0.1.3
@@ -132,10 +132,10 @@ dependencies:
       - wrapt==1.16.0
 prefix: /opt/miniconda3/envs/testbed
 
-EOF_9e95f5e7331a
+EOF_67b2b24a0689
 conda env create -f /root/environment.yml
 conda activate testbed
-EOF_439d07f66806
+EOF_f702a70fe177
 
 
 RUN echo "source /opt/miniconda3/etc/profile.d/conda.sh && conda activate testbed" > /root/.bashrc
