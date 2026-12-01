@@ -1,12 +1,5 @@
 {
   "FAIL_TO_PASS": [
-    "test_requests.py::RequestsTestCase::test_HTTP_302_ALLOW_REDIRECT_GET",
-    "test_requests.py::RequestsTestCase::test_POSTBIN_GET_POST_FILES",
-    "test_requests.py::RequestsTestCase::test_POSTBIN_GET_POST_FILES_WITH_DATA",
-    "test_requests.py::RequestsTestCase::test_basicauth_with_netrc",
-    "test_requests.py::RequestsTestCase::test_json_param_post_content_type_works",
-    "test_requests.py::RequestsTestCase::test_manual_redirect_with_partial_body_read",
-    "test_requests.py::RequestsTestCase::test_requests_history_is_saved",
     "test_requests.py::TestTimeout::test_encoded_methods"
   ],
   "PASS_TO_PASS": [
@@ -142,6 +135,13 @@
     "test_requests.py::test_prepared_request_empty_copy",
     "test_requests.py::test_prepared_request_no_cookies_copy",
     "test_requests.py::test_prepared_request_complete_copy",
-    "test_requests.py::test_prepare_unicode_url"
+    "test_requests.py::test_prepare_unicode_url",
+    "test_requests.py::RequestsTestCase::test_HTTP_302_ALLOW_REDIRECT_GET",
+    "test_requests.py::RequestsTestCase::test_POSTBIN_GET_POST_FILES",
+    "test_requests.py::RequestsTestCase::test_POSTBIN_GET_POST_FILES_WITH_DATA",
+    "test_requests.py::RequestsTestCase::test_basicauth_with_netrc",
+    "test_requests.py::RequestsTestCase::test_json_param_post_content_type_works",
+    "test_requests.py::RequestsTestCase::test_manual_redirect_with_partial_body_read",
+    "test_requests.py::RequestsTestCase::test_requests_history_is_saved"
   ]
 }
