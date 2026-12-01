@@ -1,11 +1,6 @@
 {
   "FAIL_TO_PASS": [
-    "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET",
-    "test_requests.py::RequestsTestCase::test_POSTBIN_GET_POST_FILES",
-    "test_requests.py::RequestsTestCase::test_basicauth_with_netrc",
-    "test_requests.py::RequestsTestCase::test_cookie_persists_via_api",
-    "test_requests.py::RequestsTestCase::test_headers_on_session_with_None_are_not_sent",
-    "test_requests.py::RequestsTestCase::test_uppercase_scheme_redirect"
+    "test_requests.py::RequestsTestCase::test_headers_on_session_with_None_are_not_sent"
   ],
   "PASS_TO_PASS": [
     "test_requests.py::RequestsTestCase::test_DIGESTAUTH_QUOTES_QOP_VALUE",
@@ -114,6 +109,11 @@
     "test_requests.py::TestMorselToCookieExpires::test_expires_none",
     "test_requests.py::TestMorselToCookieExpires::test_expires_valid_str",
     "test_requests.py::TestMorselToCookieMaxAge::test_max_age_invalid_str",
-    "test_requests.py::TestMorselToCookieMaxAge::test_max_age_valid_int"
+    "test_requests.py::TestMorselToCookieMaxAge::test_max_age_valid_int",
+    "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET",
+    "test_requests.py::RequestsTestCase::test_POSTBIN_GET_POST_FILES",
+    "test_requests.py::RequestsTestCase::test_basicauth_with_netrc",
+    "test_requests.py::RequestsTestCase::test_cookie_persists_via_api",
+    "test_requests.py::RequestsTestCase::test_uppercase_scheme_redirect"
   ]
 }

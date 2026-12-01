@@ -1,11 +1,6 @@
 {
   "FAIL_TO_PASS": [
-    "test_requests.py::RequestsTestCase::test_DIGESTAUTH_QUOTES_QOP_VALUE",
-    "test_requests.py::RequestsTestCase::test_HTTP_200_OK_GET_ALTERNATIVE",
-    "test_requests.py::RequestsTestCase::test_cookie_sent_on_redirect",
-    "test_requests.py::RequestsTestCase::test_custom_content_type",
-    "test_requests.py::RequestsTestCase::test_params_are_merged_case_sensitive",
-    "test_requests.py::RequestsTestCase::test_user_agent_transfers"
+    "test_requests.py::RequestsTestCase::test_DIGESTAUTH_QUOTES_QOP_VALUE"
   ],
   "PASS_TO_PASS": [
     "test_requests.py::RequestsTestCase::test_BASICAUTH_TUPLE_HTTP_200_OK_GET",
@@ -86,6 +81,11 @@
     "test_requests.py::TestCaseInsensitiveDict::test_setdefault",
     "test_requests.py::TestCaseInsensitiveDict::test_update",
     "test_requests.py::TestCaseInsensitiveDict::test_update_retains_unchanged",
-    "test_requests.py::UtilsTestCase::test_super_len_io_streams"
+    "test_requests.py::UtilsTestCase::test_super_len_io_streams",
+    "test_requests.py::RequestsTestCase::test_HTTP_200_OK_GET_ALTERNATIVE",
+    "test_requests.py::RequestsTestCase::test_cookie_sent_on_redirect",
+    "test_requests.py::RequestsTestCase::test_custom_content_type",
+    "test_requests.py::RequestsTestCase::test_params_are_merged_case_sensitive",
+    "test_requests.py::RequestsTestCase::test_user_agent_transfers"
   ]
 }

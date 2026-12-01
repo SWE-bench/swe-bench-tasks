@@ -1,6 +1,14 @@
 diff --git a/test_requests.py b/test_requests.py
 --- a/test_requests.py
 +++ b/test_requests.py
+@@ -1002,6 +1002,6 @@
+     def test_requests_history_is_saved(self):
+-        r = requests.get('https://httpbin.org/redirect/5')
++        r = requests.get(httpbin('redirect/5'))
+         total = r.history[-1].history
+         i = 0
+         for item in r.history:
+             assert item.history == total[0:i]
 @@ -1389,6 +1389,11 @@ def test_total_timeout_connect(self):
          except ConnectTimeout:
              pass
