@@ -1,6 +1,5 @@
 {
   "FAIL_TO_PASS": [
-    "test_create_expand_pow_optimization",
     "test_PythonCodePrinter",
     "test_empty_modules"
   ],
@@ -14,6 +13,7 @@
     "test_expm1_cosm1_mixed",
     "test_log1p_opt",
     "test_optims_c99",
+    "test_create_expand_pow_optimization",
     "test_matsolve",
     "test_logaddexp_opt",
     "test_logaddexp2_opt",
